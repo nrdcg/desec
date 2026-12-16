@@ -31,7 +31,7 @@ type ClientOptions struct {
 	// Maximum number of retries
 	RetryMax int
 
-	// Customer logger instance. Can be either Logger or LeveledLogger
+	// Custom logger instance. Can be either Logger or LeveledLogger
 	Logger any
 }
 
@@ -139,7 +139,7 @@ func handleResponse(resp *http.Response, respData any) error {
 
 	err = json.Unmarshal(body, respData)
 	if err != nil {
-		return fmt.Errorf("failed to umarshal response body: %w", err)
+		return fmt.Errorf("failed to unmarshal response body: %w", err)
 	}
 
 	return nil
