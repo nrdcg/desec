@@ -44,7 +44,7 @@ func readError(resp *http.Response, er error) error {
 	if err != nil {
 		return &APIError{
 			StatusCode: resp.StatusCode,
-			err:        fmt.Errorf("failed to unmarshall response body: %w: %s", err, string(body)),
+			err:        fmt.Errorf("failed to unmarshal response body: %w: %s", err, string(body)),
 		}
 	}
 
