@@ -4,7 +4,7 @@ go 1.23
 
 require (
 	github.com/hashicorp/go-retryablehttp v0.7.8
-	github.com/peterhellberg/link v1.2.0
+	github.com/peterhellberg/link v1.3.0
 	github.com/stretchr/testify v1.12.1
 )
 
